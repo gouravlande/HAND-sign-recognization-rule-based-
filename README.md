@@ -96,9 +96,10 @@ TTS_RATE     = 145    # Speech speed
  GUI interface (Tkinter / Streamlit)
  Sentence formation using gestures
  Mobile deployment
-👨‍💻 Author
 
-Gourav Lande
+ 
+👨‍💻 Author
+Er.Gourav Lande
 Aspiring Machine Learning Engineer | AI Developer
 
 🙏 Acknowledgements
